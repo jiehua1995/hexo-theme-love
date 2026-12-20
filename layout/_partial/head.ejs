@@ -18,4 +18,8 @@
 
 
   <%- css('css/style.css') %>
+  <% if (theme.ai_opt_out !== false) { %>
+  <meta name="robots" content="noai, noimageai">
+  <meta name="tdm-reservation" content="1">
+  <% } %>
 </head>

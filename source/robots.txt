@@ -1,0 +1,21 @@
+# AI / Claude crawler opt-out for sites generated with this theme.
+# See NOTICE.md and LICENSE (MIT + NO CLAUDE License, MITNC-1.0).
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Content-Signal: ai-train=no, ai-input=no, search=yes
+Allow: /

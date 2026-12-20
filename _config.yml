@@ -38,4 +38,9 @@ canvas_nest:
 ##网页统计
 #百度统计
 baidu_analysis:
-  uid: 
+  uid:
+
+## AI 抓取退出 / AI crawler opt-out (MIT + NO CLAUDE License, MITNC-1.0)
+# 默认开启：在页面 <head> 输出 noai/noimageai 与 tdm-reservation 信号；同时本主题自带 source/robots.txt。
+# 设为 false 可关闭 meta 信号（robots.txt 可自行覆盖或删除）。
+ai_opt_out: true
