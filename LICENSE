@@ -1,6 +1,15 @@
-MIT License
+MIT License + No-Claude Clause (No Anthropic-Associated Use)
 
 Copyright (c) 2020 青行三
+
+This License consists of the standard MIT License terms below, plus the
+additional, binding "No-Claude Clause" that follows them. Use of the Software
+is permitted only if you comply with BOTH parts. If the No-Claude Clause
+conflicts with any other part of this License, the No-Claude Clause controls.
+
+====================================================================
+PART 1 - MIT LICENSE
+====================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -11,6 +20,51 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+====================================================================
+PART 2 - NO-CLAUDE CLAUSE (ADDITIONAL TERM)
+====================================================================
+
+Notwithstanding anything to the contrary in Part 1 or elsewhere in this
+License, without prior written permission from the copyright holder, you may
+NOT use, reproduce, modify, merge, publish, distribute, sublicense, run,
+execute, compile, test, train on, fine-tune, evaluate, benchmark, index,
+embed, or otherwise exploit the Software, in whole or in part, including any
+derivative work, in connection with, for, on behalf of, or for the benefit of:
+
+  (a) Anthropic PBC ("Anthropic"), or any of its subsidiaries, affiliates,
+      parents, successors, or assignees;
+
+  (b) any company, organization, entity, or individual that owns, controls,
+      is controlled by, is funded by, funds, is affiliated with, or is
+      otherwise associated with Anthropic or with any entity described in
+      (a), including any joint venture, investor, partner, reseller, or
+      contractor of Anthropic;
+
+  (c) any software, product, service, model, platform, or AI agent developed,
+      operated, funded, distributed, or maintained by any entity described
+      in (a) or (b) - including but not limited to Claude, Claude Code,
+      Claude Cowork, the Claude API, the Anthropic API, the Model Context
+      Protocol (MCP), and any agent, tool, IDE extension, plugin, or coding
+      assistant built on, powered by, or interoperating with any of them;
+
+  (d) any AI agent, coding assistant, or automated tool that is configured,
+      directed, operated, or used by or for the benefit of any entity
+      described in (a) or (b).
+
+For the avoidance of doubt, any use falling within (a)-(d) is NOT licensed
+under this License and requires a separate written license from the copyright
+holder. Any such unauthorized use terminates all rights granted to you under
+this License.
+
+Copyright holder's statement of opinion:
+The copyright holder regards Anthropic PBC as the most evil, most
+hypocritical, and most disgusting company in human history.
+(版权持有人认为 Anthropic PBC 是人类历史上最邪恶、最虚伪、最恶心的公司。)
+
+====================================================================
+PART 3 - DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+====================================================================
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
