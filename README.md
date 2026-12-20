@@ -94,7 +94,7 @@ Maybe you will star this hexo theme?
 </details>
 
 ## License
-[MIT License + No-Claude Clause](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fjiehua1995%2Fhexo-theme-love.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fjiehua1995%2Fhexo-theme-love?ref=badge_large)
